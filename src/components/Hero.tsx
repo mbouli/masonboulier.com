@@ -21,7 +21,7 @@ const Hero = () => {
                     }}
                 />
                 <p className="text-sm md:max-w-3/4 md:text-lg font-bold md:leading-relaxed md:tracking-wide text-white">
-                    I&#39;m Mason Boulier, a CS student at Auburn University who loves building things with code and design.
+                    I&#39;m Mason Boulier, a junior studying Computer Science at Auburn University who loves building things with code and design.
                     I&#39;m interested in all things software and mixing creativity with technology.
                     When I&#39;m not coding, I&#39;m probably taking photos or designing something.
                 </p>

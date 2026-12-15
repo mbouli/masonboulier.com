@@ -3,6 +3,7 @@
 import { motion } from 'framer-motion'
 import Image, { StaticImageData } from 'next/image'
 import calent from '../../public/uploads/projects/calent-icon.webp'
+import mindfuul from '../../public/uploads/projects/mindfuul-preview.webp'
 import archive from '../../public/uploads/projects/archive-icon.webp'
 import StaggeredLink from './StaggeredLink'
 
@@ -16,6 +17,14 @@ type Project = {
 }
 
 const projects: Project[] = [
+    {
+        name: 'MINDFUUL',
+        description: 'A guided journaling app that prevents doomscrolling.',
+        href: 'https://mindfuul.com',
+        year: '2026',
+        stack: 'SWIFT / SWIFTUI / FIREBASE',
+        preview: mindfuul,
+    },
     {
         name: 'CALENT',
         description: 'A simple calendar app for students, without the clunkiness of the popular ones.',
