@@ -30,8 +30,8 @@ const Hero = () => {
                 </p>
                 <div className="flex gap-6 pt-4 text-sm md:text-base text-accent transition-colors duration-500">
                     <StaggeredLink href="https://github.com/mbouli">GitHub</StaggeredLink>
+                    <StaggeredLink href="https://linkedin.com/in/masonboulier">LinkedIn</StaggeredLink>
                     <StaggeredLink href="https://photo.mase.zip" newTab={true}>Photo Archive</StaggeredLink>
-                    <StaggeredLink href="mailto:mtb0121@auburn.edu">Email</StaggeredLink>
                 </div>
             </Reveal>
         </header>
