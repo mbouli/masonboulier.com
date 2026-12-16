@@ -31,7 +31,8 @@ const Hero = () => {
                 <div className="flex gap-6 pt-4 text-sm md:text-base text-accent transition-colors duration-500">
                     <StaggeredLink href="https://github.com/mbouli">GitHub</StaggeredLink>
                     <StaggeredLink href="https://linkedin.com/in/masonboulier">LinkedIn</StaggeredLink>
-                    <StaggeredLink href="https://photo.mase.zip" newTab={true}>Photo Archive</StaggeredLink>
+                    <StaggeredLink href="https://mase.zip" newTab={true}>Photo Archive</StaggeredLink>
+                    <StaggeredLink href="/404">???</StaggeredLink>
                 </div>
             </Reveal>
         </header>
