@@ -1,12 +1,8 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
-import { preload } from "react-dom";
 import "./globals.css";
-import AccentProvider from "@/components/AccentProvider";
+import AccentProvider from "@/components/layout/AccentProvider";
 
-// Subset to Latin-1 + the punctuation the site actually uses, so the render-blocking
-// font payload is ~18KB per face instead of ~64KB. next/font emits the preload link
-// and a metric-matched fallback, so text paints immediately instead of waiting.
 const ppnmBook = localFont({
   src: "../fonts/PPNM-Book.woff2",
   variable: "--font-ppnm-book",
@@ -41,10 +37,6 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  // The wordmark is applied as a CSS mask via an inline style, which the preload scanner
-  // does not pick up. This emits a single deduped preload into <head>.
-  preload("/masonboulier.webp", { as: "image", type: "image/webp", fetchPriority: "high" });
-
   return (
     <html lang="en" className={`${ppnmBook.variable} ${ppnmMedium.variable}`}>
       <body className="antialiased">

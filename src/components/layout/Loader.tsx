@@ -7,8 +7,6 @@ export default function Loader() {
     const [done, setDone] = useState(false);
 
     useEffect(() => {
-        // Browsers restore the previous scroll position on refresh, which drops you partway
-        // into the work section. The intro should always start at the top.
         window.history.scrollRestoration = 'manual';
         window.scrollTo({ top: 0, behavior: 'instant' });
     }, []);
@@ -22,7 +20,7 @@ export default function Loader() {
                     transition={{
                         delay: 1.25,
                         duration: 0.75,
-                        ease: [0.895, 0.03, 0.685, 0.22], // EASE IN QUART
+                        ease: [0.895, 0.03, 0.685, 0.22],
                     }}
                     onAnimationComplete={() => setDone(true)}
                     className="fixed inset-0 z-50 bg-accent text-white flex items-center justify-center"

@@ -2,12 +2,12 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, ReactNode } from 'react';
 
 const PALETTE = [
-    { accent: '#FF3D49', silk: '#9F6565' }, // red (default)
-    { accent: '#9B4DFF', silk: '#82659F' }, // purple
-    { accent: '#FF4DA6', silk: '#9F6582' }, // pink
-    { accent: '#FF7A1A', silk: '#9F7E65' }, // orange
-    { accent: '#2E8BFF', silk: '#65829F' }, // blue
-    { accent: '#8ACE00', silk: '#8a9f65' }, // brat
+    { accent: '#FF3D49', silk: '#9F6565' },
+    { accent: '#9B4DFF', silk: '#82659F' },
+    { accent: '#FF4DA6', silk: '#9F6582' },
+    { accent: '#FF7A1A', silk: '#9F7E65' },
+    { accent: '#2E8BFF', silk: '#65829F' },
+    { accent: '#8ACE00', silk: '#8a9f65' },
 ];
 
 type AccentContextValue = {

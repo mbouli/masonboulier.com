@@ -3,7 +3,6 @@ import { motion } from "framer-motion";
 
 type StaggeredLinkProps = {
     children: string;
-    /** Omit to render inline text instead of an anchor (e.g. when already inside a link). */
     href?: string;
     DURATION?: number;
     STAGGER?: number;

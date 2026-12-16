@@ -3,7 +3,6 @@
 :root {
   --background: #171717;
   --foreground: #ffffff;
-  /* Cycled at runtime by AccentProvider — see PALETTE there. */
   --accent: #FF3D49;
 }
 
@@ -13,13 +12,6 @@
   --color-accent: var(--accent);
   --font-sans: var(--font-ppnm-book);
   --font-medium: var(--font-ppnm-medium);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #171717;
-    --foreground: #ffffff;
-  }
 }
 
 html {
